@@ -1,0 +1,44 @@
+@media (max-width: 1024px) {
+  .carte {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .menu_cote {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .conteneur {
+    flex-direction: column;
+  }
+
+  .menu_cote {
+    width: 100%;
+    margin-bottom: 1rem;
+  }
+
+  .categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .categories li {
+    margin: 0;
+  }
+
+  .main-conteneur {
+    width: 100%;
+  }
+
+  .carte {
+    grid-template-columns: 1fr;
+  }
+
+  .panier {
+    position: static;
+    margin-bottom: 1rem;
+  }
+}

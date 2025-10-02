@@ -1,0 +1,6 @@
+:root {
+  --c-black: rgba(0, 0, 0, 0.7);
+  --c-black-opacity: rgba(0, 0, 0, 0.1);
+  --c-white: #ebf3ec;
+  --c-white-grey: #edf5ed;
+}
